@@ -13,7 +13,7 @@ namespace NueGames.NueDeck.Editor
         [OnOpenAsset]
         public static bool OpenEditor(int instanceId, int line)
         {
-            CardData obj = EditorUtility.InstanceIDToObject(instanceId) as CardData;
+            CardData obj = Selection.activeObject as CardData;
             if (obj != null)
             {
                 CardEditorWindow.OpenCardEditor(obj);
